@@ -4,6 +4,6 @@ public class App {
     }
 
     public static void main(String[] args) {
-        perkenalan("Sera Amellia");
+        perkenalan("Muhammad Faiz");
     }
 }
